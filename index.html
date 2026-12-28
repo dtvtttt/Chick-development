@@ -1,0 +1,183 @@
+<!doctype html><html lang="vi" translate="no"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Biology • Phôi gà trong trứng</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#041321;color:#eef9ff;font:16px Arial}main{max-width:1460px;margin:auto;padding:8px 14px}header,footer,nav{display:flex;gap:7px;align-items:center;flex-wrap:wrap}header img{width:41px}b{color:#76ead3}h1{font-size:20px;margin:0 auto 0 10px}button,select{border:1px solid #2d5369;background:#102b42;color:inherit;border-radius:9px;font:bold 14px Arial;padding:9px 13px;cursor:pointer}button:hover{border-color:#65edcf}.on{background:#69e9cd;color:#042932}nav{margin:8px 0}nav button{flex:1;min-width:112px}canvas{display:block;width:100%;height:min(46vw,calc(100dvh - 202px));min-height:340px;background:#091e31;border-radius:16px}footer{margin:9px 0}input{flex:1;accent-color:#60efd0;width:100px}small{display:block;font-weight:normal;margin-top:3px;font-size:.91em}a{color:#95e5dc}details{font-size:13px;color:#b1cddd;line-height:1.5}summary{cursor:pointer}body.big nav,body.big details{display:none}.big main>div{display:none}.big canvas{margin-top:6px;height:calc(100dvh - 122px)}@media(max-width:760px){main{padding:5px}header b{display:none}h1{font-size:15px;margin:0 auto}button,select{font-size:12px;padding:6px}nav button{min-width:28%}canvas,.big canvas{height:46vw;min-height:0}header img{width:30px}}
+nav button{min-width:100px} @media(max-width:760px){main{overflow-x:auto}canvas,.big canvas{width:100%;height:181vw}nav button{font-size:11px}}canvas{height:min(46vw,calc(100dvh - 252px))}#layers button{font-size:13px;padding:5px}#layers small{display:inline;margin-left:6px}@media(max-width:760px){canvas{height:181vw}} </style>
+<main><header><img src="data:image/webp;base64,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" alt="DTV"><b>Biology</b><h1 id="name"></h1><span id="lang"></span><button id="big"></button><button id="full">⛶</button></header>
+<nav id="tabs"></nav><canvas id="cv" width="1800" height="825" aria-label="Phôi gà trong trứng"></canvas>
+<nav id="layers"></nav><footer><button id="tag"></button><button id="play"></button><button id="reset">↺</button><button id="hold"></button><input id="seek" type="range" min="0" max="48" step=".01" aria-label="Thời gian"><span id="sec"></span><select id="speed" aria-label="Tốc độ"></select></footer><details><summary>Ghi chú · Notes</summary>Chọn tên màng để làm nổi bật và lặp lại giai đoạn quan sát. Chọn Tự động để tiếp tục. Hình cắt minh họa, không theo tỉ lệ. Mỗi mốc kéo dài 6 giây ở tốc độ 1×. Thời gian nở thường khoảng 21 ngày. Lòng trắng cung cấp nước và protein. Túi noãn hoàng bao quanh phần lòng đỏ giàu dinh dưỡng.<br>Select a membrane to highlight it and loop a stage. Choose Auto to continue. Schematic cutaway, not to scale. Each milestone lasts six seconds at normal speed. Chickens usually hatch around day 21.</details></main><script>
+const $=id=>document.getElementById(id),cv=$('cv'),c=cv.getContext('2d'),pi=Math.PI,R='#ff696b',B='#47c7ff',M='#72efd1',G='#ffda81',W='#f2faff',D='#091e31'
+let t=0,l=0,run=true,hold=false,big=false,last=0,video=false
+function tr(s){let [a,b]=s.split('|');return !b?a:l===1?a:l===2?b:a+'<small>'+b+'</small>'}
+function txt(s,x,y,k=17,col=W){c.font='bold '+k+'px Arial';c.fillStyle=col;c.textAlign='center';c.textBaseline='middle';c.fillText(s,x,y)}
+function label(s,x,y,k=17,col=W){let a=tr(s).replace('</small>','').split('<small>');a.forEach((v,i)=>txt(v,x,y+(i-(a.length-1)/2)*(k+3),i?k-1:k,i?'#c4dded':col))}
+function box(x,y,w,h,r,col){c.beginPath();c.roundRect(x,y,w,h,r);c.fillStyle=col;c.fill()}
+function oval(x,y,a,b,col){c.beginPath();c.ellipse(x,y,a,b,0,0,2*pi);c.fillStyle=col;c.fill()}
+function grad(x,y,X,Y,...v){let g=c.createLinearGradient(x,y,X,Y);v.forEach((z,i)=>g.addColorStop(i/(v.length-1),z));return g}
+function line(p,col,w){c.beginPath();p.forEach(([x,y],i)=>i?c.lineTo(x,y):c.moveTo(x,y));c.strokeStyle=col;c.lineJoin=c.lineCap='round';c.lineWidth=w;c.stroke()}
+function arrow(x,y,a,col=W,k=7){c.save();c.translate(x,y);c.rotate(a);line([[-k,-k],[1,0],[-k,k]],D,6);line([[-k,-k],[1,0],[-k,k]],col,3);c.restore()}
+const {sin,cos,min,max}=Math
+function ease(v){v=min(1,max(0,v));return v*v*(3-2*v)}
+function shape(d,f,s,w=1.5){let p=new Path2D(d);if(f){c.fillStyle=f;c.fill(p)}if(s){c.strokeStyle=s;c.lineWidth=w;c.stroke(p)}return p}
+function ball(x,y,r,a,b,z){let g=c.createRadialGradient(x-r*.35,y-r*.42,r*.08,x,y,r);g.addColorStop(0,a);g.addColorStop(.68,b);g.addColorStop(1,z);oval(x,y,r,r,g)}
+function eye(x,y,r){oval(x,y,r+1,r+1,'#56342e');oval(x,y,r,r,'#190e1e');oval(x-r*.3,y-r*.38,r*.34,r*.34,W)}
+function bird(x,y,k,male,chick=false){
+c.save();c.translate(x,y);c.scale(male?-k:k,k)
+let gold='#ffb43d',feather=chick?'#ffe680':male?'#145458':'#ae5126'
+oval(0,47,62,6,'#04132680')
+for(let a of [-17,14]){line([[a,17],[a,42],[a+15,44]],gold,5);line([[a,41],[a-7,44]],gold,3)}
+if(!chick)for(let j=0;j<6;j++){
+c.save();c.translate(-33,-7);c.rotate(j*.155-.36)
+shape(male?'M0 0 Q-83 -106 -101 13 Q-65 -54 -10 16Z':'M0 5 Q-62 -16 -56 -48 Q-10 -32 4 0Z',grad(0,0,-49,-47,male?'#071929':'#6f241d',feather,male?'#3fb9a1':'#db8140'),'#142b39',1);c.restore()}
+c.save();c.scale(1,1+.018*sin(t*4))
+oval(0,-3,58,39,grad(0,-39,0,39,chick?'#fff7b5':male?'#21867a':'#efa052',feather,chick?'#e58f24':'#442130'))
+shape('M-47 -9 Q-16 -41 22 -13 Q7 32 -47 -9',grad(0,-24,0,12,chick?'#fff9bd':male?'#ce5523':'#874123',feather))
+for(let j=0;j<4;j++)shape('M'+(-40+10*j)+' -10 q6 13 14 10',null,chick?'#efb24d':'#fcb46e96',2)
+if(!chick)shape('M11 -23 Q24 -32 28 -69 L55 -61 Q50 -37 56 -7 L42 -14 42 -2 31 -12 23 -4 20 -21Z',grad(0,-68,0,-4,'#f6b748','#cd5421','#803522'))
+let h=chick?-32:-65+2*sin(t*3),r=chick?30:22
+if(!chick){for(let j=0;j<4;j++)oval(27+10*j,h-18,8,(male?20:11)-2*Math.abs(2-j),'#ee3947');oval(56,h+19,9,male?17:10,'#dc303e')}
+ball(44,h,r,chick?'#fffdd0':'#ffdd77',chick?'#ffe16b':'#ed893c',chick?'#f1b735':'#c14a28')
+shape('M'+(40+r)+' '+(h-4)+' l20 9 -20 6Z',gold,'#df7922')
+eye(51,h-4,chick?6:4)
+c.restore();c.restore()}
+const stages=['Start|Bắt đầu ấp','Day 2|Ngày 2','Day 4|Ngày 4','Day 7|Ngày 7','Day 12|Ngày 12','Day 18|Ngày 18','Day 20|Ngày 20','Day 21|Ngày 21']
+const layers=['Yolk sac|Túi noãn hoàng','Amnion|Màng ối','Allantois|Túi niệu','Chorion|Màng đệm']
+const colors=['#ffcf4a','#5ae9ff','#ff8a9a','#a7ef94']
+let focus=-1,tags=true
+const events=[
+['Blastoderm|Đĩa phôi','The egg was fertilized inside the hen. Cells have already divided on top of the yolk.|Trứng đã được thụ tinh trong cơ thể gà mái. Trên bề mặt noãn hoàng đã có một đĩa gồm nhiều tế bào.'],
+['First heartbeats|Tim bắt đầu đập','The embryonic heart starts beating. Blood vessels spread over the yolk.|Tim phôi bắt đầu đập. Các mạch máu phát triển trên bề mặt noãn hoàng.'],
+['Membranes form|Các màng ngoài phôi','The amnion surrounds the embryo. The allantois grows outward. The eye and limb buds become visible.|Màng ối bao quanh phôi. Túi niệu lớn dần. Có thể nhận ra mắt và các mầm chi.'],
+['A beak appears|Mỏ dần hiện rõ','The beak and limbs take shape. The allantois joins the chorion to form a surface rich in blood vessels.|Mỏ và các chi dần rõ. Túi niệu kết hợp với màng đệm tạo bề mặt giàu mạch máu.'],
+['Growing chick|Phôi lớn dần','Feather germs develop. Oxygen enters through shell pores and carbon dioxide leaves.|Các mầm lông phát triển. O₂ đi vào qua lỗ nhỏ trên vỏ trứng, CO₂ đi ra theo chiều ngược lại.'],
+['Ready to hatch|Chuẩn bị nở','The chick fills much of the egg. Its beak points toward the air cell at the blunt end.|Gà con chiếm phần lớn thể tích trứng. Mỏ hướng về buồng khí ở đầu to.'],
+['First lung breaths|Bắt đầu thở bằng phổi','The remaining yolk sac is drawn into the abdomen. The beak pierces the air cell membrane and lung breathing begins.|Túi noãn hoàng còn lại được thu vào bụng. Mỏ xuyên qua màng ngăn buồng khí, gà con bắt đầu thở bằng phổi.'],
+['Hatching|Gà con nở','The chick uses its egg tooth to crack the shell and pushes the pieces apart. Hatching time varies.|Gà con dùng răng trứng ở đầu mỏ để làm nứt vỏ, rồi đẩy vỏ ra. Thời điểm nở có thể thay đổi.']]
+const funcs=['Vessels in the sac carry nutrients from the yolk to the embryo.|Mạch máu trên túi vận chuyển chất dinh dưỡng từ noãn hoàng đến phôi.','Amniotic fluid surrounds the embryo and cushions it against shocks.|Dịch ối bao quanh phôi, giúp giảm tác động của va chạm.','Stores nitrogenous waste and works with the chorion in gas exchange.|Tích trữ chất thải chứa nitrogen và phối hợp với màng đệm để trao đổi khí.','The outer membrane joins the allantois. Their vessels exchange gases through shell pores.|Màng ngoài cùng kết hợp với túi niệu. Hệ mạch ở đây trao đổi khí qua các lỗ trên vỏ.']
+function ellipse(x,y,a,b,col,w=2){c.beginPath();c.ellipse(x,y,a,b,0,0,pi*2);c.lineWidth=w;c.strokeStyle=col;c.stroke()}
+function tag(s,x,y,X,Y,col=W){
+if(!tags)return
+line([[x,y],[X,Y]],D,3.6);line([[x,y],[X,Y]],col,1.6);oval(X,Y,4,4,D);oval(X,Y,2.8,2.8,col)
+box(x-77,y-23,154,46,10,'#071e32f5');label(s,x,y,15,col)}
+function para(s,y){
+let top=y
+tr(s).replace('</small>','').split('<small>').forEach((v,j)=>{
+let arr=[''];c.font='bold 16px Arial';for(let z of v.split(' ')){let tmp=arr.at(-1)+' '+z;if(c.measureText(tmp).width>397)arr.push(z);else arr[arr.length-1]=tmp}
+arr.forEach(v=>{txt(v,220,top,16,j?'#c0d9ea':W);top+=21});top+=8})}
+function chick(x,y,k,d){
+c.save();c.translate(x,y);c.scale(k,k);c.rotate(.018*sin(t*4))
+let down=ease((d-8)/10),skin=down>.68?'#ffd97e':down>.15?'#f4b387':'#eb8878'
+shape('M-39 -28 C-10 -86 86 -60 94 6 Q99 54 37 68 Q12 72 -24 47 C39 56 57 -20 -3 -11Z',grad(0,-61,0,65,'#ffd8ae',skin,'#b75047'),'#913e3c',2)
+if(d>3){
+shape('M38 38 Q23 18 8 30 L-20 20',null,'#9e5343',12)
+shape('M38 38 Q23 18 8 30 L-20 20',null,skin,8)
+for(let j=-1;j<=1;j++)line([[-19,20],[-33,22+j*6]],'#ffc17a',3)
+shape('M17 -26 Q57 -8 74 14 Q33 16 17 -26',grad(26,-22,50,18,'#ffe4bf',skin),'#af654d',1.5)}
+if(d>7)for(let j=0;j<46;j++){let a=j*.065;let X=31+54*cos(a),Y=0-51*sin(a);line([[X,Y],[X+4*down,Y-6*down]],'#ffde99',2)}
+let h=d<7?-26:-19
+ball(-36,h,40,'#ffdfba',skin,'#aa4f43')
+if(d>=5){let n=10+min(22,d*1.4);shape('M-66 -21 l-'+n+' 16 L-65 1Z','#ffc15d','#a84a30');line([[-66,-10],[-64-n,-6]],'#9c4a31',1.4)}
+if(d<15)eye(-47,h-4,10+6*sin(d*.2));else shape('M-61 -20 q12 12 24 0',null,'#5f3729',4)
+if(d<8)ball(-6,2,6+1.5*sin(9*t),'#ffd6bc','#f24850','#9a1d37')
+c.restore()}
+const shellPath='M131 271 C131 140 244 79 359 87 C502 96 635 188 623 282 C612 388 455 459 322 452 C209 446 131 376 131 271Z'
+function inside(d,i,u){
+let h=focus,glow=j=>h===j?6+sin(t*5):2.8
+shape(shellPath,grad(148,114,565,449,'#ffefcb','#e7ad70','#ffe7b6','#be814d'),'#fff2cb',3)
+c.save();c.translate(377,270);c.scale(.951,.943);c.translate(-377,-270)
+shape(shellPath,grad(180,109,536,408,'#bdc9d1','#fff2cf','#ffdfac','#a37354'),'#875938',2);c.clip(new Path2D(shellPath))
+let air=101+41*ease(d/19)+114*ease((d-18.8)/1)
+if(d>=3){
+c.save();c.translate(377,270);c.scale(.974,.97);c.translate(-377,-270);shape(shellPath,'#854f4b38',colors[3],glow(3)+2);c.restore()
+let grow=ease((d-3)/7)
+shape('M390 258 C470 297 470 208 526 241',null,'#a5464d',12)
+oval(486,245,39+grow*72,41+grow*71,'#ca575f7d')
+ellipse(486,245,39+grow*72,41+grow*71,colors[2],glow(2))
+if(d>=5){c.save();c.translate(377,270);c.scale(.94,.92);c.translate(-377,-270)
+shape(shellPath,null,'#bc5556',14);shape(shellPath,null,colors[2],glow(2));c.restore()
+for(let j=0;j<32;j++){let a=j*pi/16,X=371+211*cos(a),Y=271+143*sin(a);line([[X,Y],[X-15*cos(a)+9*sin(a*5),Y-20*sin(a)]],'#c95553',2)}}}
+shape('M100 108 L172 109 Q'+(air+40)+' 255 172 418 H98Z','#c9f3f6','#6faab8',3)
+let cx=389,cy=299+64*ease(d/12),r=119-35*ease(d/12)-58*ease((d-12)/8)
+if(d<17){
+ball(cx,cy,r,'#fff5ad','#ffa833','#cc5e1a')
+if(d>=1.4){
+ellipse(cx,cy,r+2,r+2,colors[0],glow(0))
+for(let j=0;j<16;j++){let a=j*pi/8,ex=cx+.92*r*cos(a),ey=cy+.9*r*sin(a),xm=cx+r*.38*cos(a),ym=cy+r*.4*sin(a)-r*.19
+let col=j%3?'#bc472dcc':'#913a56cc'
+shape('M389 '+(cy-r*.75)+' Q'+xm+' '+ym+' '+ex+' '+ey,null,col,1.6)
+line([[ex,ey],[ex-8*sin(a),ey+5*cos(a)]],col,1.3)}}}
+let k=.26+1.71*ease(d/19)-(i===5?.16:0),X=369+19*ease(d/14),Y=183+87*ease(d/18)
+if(i===0){oval(383,181,32,10,'#fffedf');for(let j=0;j<36;j++)oval(383+24*sin(j*6)*cos(j),181+6*sin(j*2),2,1.8,'#d68550')}
+else{
+if(d<17)shape('M'+X+' '+Y+' Q'+(X-36)+' '+(Y+58)+' 389 '+(cy-r*.7),null,'#bb4948',9)
+if(d>=3&&d<19.9){
+oval(X,Y,k*105+8,k*76+8,'#4aaace80');ellipse(X,Y,k*105+8,k*76+8,colors[1],glow(1))
+for(let j=0;j<10;j++)oval(X+99*k*cos(j),Y+68*k*sin(j),2,2,'#a8f8ff')}
+if(d<3){shape('M346 179 q-8 -19 11 -16 q36 6 29 31',null,'#e67e77',11);ball(360,179,5+sin(9*t),'#fff','#ec3e43','#af2334')}
+else chick(X,Y,k,d)}
+c.restore()
+if(i===0){tag('Blastoderm|Đĩa phôi',563,105,381,180,M);tag('Albumen|Lòng trắng',640,373,504,313);tag('Yolk|Noãn hoàng',330,501,387,348,G)}
+if(i===1){tag('Heart|Tim phôi',243,58,360,178,'#ff9f96');tag('Blood vessels|Mạch máu',552,478,444,349,G)}
+if(i===5){line([[375,357],[351,391]],"#be5650",6);
+ball(340,394,32,'#fff5ad','#ffa833','#cc5e1a');ellipse(340,394,33,33,colors[0],3)}
+if(i>=2&&i<=5){
+tag('Chorion|Màng đệm',237,51,324,105,colors[3])
+tag('Allantois|Túi niệu',637,128,i>=4?544:505,i>=4?183:215,colors[2])
+tag('Amnion|Màng ối',96,398,18+.951*(X-k*105-8),15+.943*Y,colors[1])
+tag('Yolk sac|Túi noãn hoàng',479,503,i===5?368:18+.951*(cx+r),i===5?411:15+.943*cy,colors[0])
+if(i<5)tag('Embryo|Phôi',95,130,X+6*k,Y-37*k,W)
+if(i===4||i===3){for(let j=0;j<2;j++){let x=457+54*j,y=123+29*j,col=j?G:M,z=j?-1:1
+line([[x,y-46],[x,y+29]],'#123248',6);line([[x,y-46],[x,y+29]],col,3);arrow(x,j?y-46:y+29,z*pi/2,col,6)
+oval(x,y-8+z*(((t*.65)%1)-.5)*70,5,5,col);txt(j?'CO₂':'O₂',x,y-63,18,col)}}}
+if(i===6)tag('Beak|Mỏ',203,415,212,260,G)
+tag('Air cell|Buồng khí',90,259,161,274,M)
+tag('Shell|Vỏ trứng',668,368,621,268,G)
+}
+function hatch(u){
+let p=ease((u-.24)/.51)
+if(u<.28){shape(shellPath,grad(140,90,480,420,'#fff2cc','#ffe3b3','#bd7d41'),'#ffdead',4)
+let a=[[375,90],[350,151],[392,202],[354,253],[400,301],[366,371],[384,451]]
+line(a.slice(0,2+Math.floor(u*19)),'#854b2c',5)}
+else{bird(364,324-33*p,1.2+1.1*p,false,true)
+for(let s of [-1,1]){c.save();c.translate(369+s*141*p,283+79*p);c.rotate(.86*s*p);c.scale(s*(1-.44*p),1-.37*p)
+shape('M0 -181 C125 -177 240 -80 240 0 Q219 163 0 175 L20 115 -10 57 24 0 -18 -44 20 -88Z',grad(0,-141,80,169,'#fff4d9','#e8b574','#986336'),'#ffe6be',4);c.restore()}}}
+function draw(){
+let m=cv.height>cv.width,i=min(7,Math.floor(t/6)),u=t/6-i,scale=cv.width/(m?750:1200)
+let days=[0,2,4,7,12,18,20,21],d=days[i]+(i<6?u*.6:0)
+c.setTransform(scale,0,0,scale,0,0);c.fillStyle='#051625';c.fillRect(0,0,1200,1500)
+box(0,0,749,550,18,grad(0,0,0,550,'#102f45','#072035'))
+if(i===7)hatch(u);else inside(d,i,u)
+c.save();if(m){c.translate(56,558);c.scale(1.45,1.45)}else c.translate(758,0)
+box(0,0,441,550,18,'#102d42')
+label(stages[i],220,32,18,G)
+for(let j=0;j<8;j++){let x=30+j*54;oval(x,75,14,14,i===j?G:'#22465c');txt([0,2,4,7,12,18,20,21][j],x,75,14,i===j?D:W)}
+label(events[i][0],220,125,21,M);para(events[i][1],172)
+box(11,315,418,220,15,'#061c2f')
+let n=focus>=0?focus:[0,0,1,2,3,0,1,3][i]
+label('Extraembryonic membranes|Các màng ngoài phôi',220,344,16,W)
+label(layers[n],220,394,19,colors[n]);para(funcs[n],429)
+c.restore()}
+
+$('tag').onclick=()=>{tags=!tags;ui()}
+function ui(){
+$('tag').textContent=l===1?'Labels':'Nhãn';$('tag').className=tags?'on':''
+
+$('name').innerHTML=tr('Chick development|Phôi gà trong trứng')
+function group(id,arr,n,cb){$(id).innerHTML=arr.map((s,j)=>'<button class="'+(j===n?'on':'')+'">'+tr(s)+'</button>').join('');[...$(id).children].forEach((b,j)=>b.onclick=()=>{cb(j);ui()})}
+group('lang',['EN · VI','EN','VI'],l,j=>l=j)
+group('tabs',stages,Math.min(7,Math.floor(t/6)),j=>{t=j*6;run=true;hold=false;focus=-1})
+group('layers',['Auto|Tự động',...layers],focus+1,j=>{focus=j-1;if(j){if(t<12||t>=30)t=18;hold=true;tags=true}else hold=false})
+$('play').textContent=run?l===1?'Ⅱ Pause':'Ⅱ Dừng':l===1?'▶ Play':'▶ Phát'
+$('big').textContent=big?l===1?'Study':'Học tập':l===1?'Present':'Trình chiếu'
+$('hold').textContent=l===1?'Loop stage':'Lặp pha';$('hold').className=hold?'on':''
+draw()}
+for(let i=1;i<=8;i++)$('speed').add(new Option(i/4+'×',i/4,i===4,i===4))
+$('play').onclick=()=>{run=!run;ui()}
+$('reset').onclick=()=>{run=true;t=0;hold=false;focus=-1;ui()}
+$('hold').onclick=()=>{hold=!hold;ui()}
+$('seek').oninput=e=>{focus=-1;t=Math.min(47.999,+e.target.value);run=false;ui()}
+$('full').onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen?.().catch(()=>$('full').textContent='F11')
+$('big').onclick=()=>{big=!big;document.body.classList.toggle('big',big);ui()}
+function resize(){let m=innerWidth<=760;cv.width=m?1500:2400;cv.height=m?2720:1100;cv.style.objectFit='contain';draw()}
+function frame(ms){let a=Math.floor(t/6);if(run){let dt=Math.min(.08,(ms-last)/1000)* +$('speed').value;t+=dt;if(hold&&t>=6*(a+1))t-=6;t%=48;if(Math.floor(t/6)!==a)ui();else draw()}last=ms;$('seek').value=t;$('sec').textContent=t.toFixed(1)+' / 48 s';requestAnimationFrame(frame)}
+window.onresize=resize;resize();ui();requestAnimationFrame(frame)
+</script></html>
